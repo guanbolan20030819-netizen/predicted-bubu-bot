@@ -1,3 +1,7 @@
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/guanbolan20030819-netizen/predicted-bubu-bot/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/guanbolan20030819-netizen/predicted-bubu-bot/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+
 # predicted-bot-recorded
 
 Dry-run rebuild of a low-volatility BTC + ETH trend-following bot for `predicted.gg`.

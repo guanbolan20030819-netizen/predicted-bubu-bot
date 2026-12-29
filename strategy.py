@@ -2,8 +2,8 @@
 BTC+ETH only, slow EMA48/168 no momentum filter (turnover 313x->11x),
 vol-target style 0.30x/coin, daily +2%/-1%. MPPM(gamma=10) rewards low vol."""
 COINS=["BTC","ETH"]
-WEIGHT=0.30
-MAX_GROSS=0.60
+WEIGHT=0.15
+MAX_GROSS=0.30
 REBALANCE_BAND=0.05
 DAILY_TAKE=0.020
 DAILY_STOP=-0.010
